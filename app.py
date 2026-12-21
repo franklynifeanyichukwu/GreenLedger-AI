@@ -26,7 +26,7 @@ st.set_page_config(
 )
 
 APP_DIR = Path(__file__).resolve().parent
-MODEL_PATH = APP_DIR / "logistic_regression_artifacts" / "logistic_regression_pipeline.joblib"
+MODEL_PATH = APP_DIR / "logistic_regression_pipeline.joblib"
 
 FEATURES = [
     "monthly_income_k",
